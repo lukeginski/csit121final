@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Labs | Luke Ginski</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Luke Ginski: CSIT 121 Portfolio</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="labs.html">Labs</a>
+      <a href="reflections.html">Reflections</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <h2>Lab Summaries</h2>
+    <p>Here is a summary of every lab I completed this semester. Click the lab title to open the actual lab.</p>
+
+    <h3><a href="lab01/aboutme.html">Lab 01: Student Bio</a></h3>
+    <p>My very first HTML page. I built a simple bio using semantic elements like header, main, section, and footer. No CSS was used, just clean HTML structure.</p>
+    <ul>
+      <li>Used semantic HTML elements for structure</li>
+      <li>Created sections for About Me, Education, and Hobbies</li>
+      <li>Practiced proper heading hierarchy</li>
+    </ul>
+
+    <h3><a href="lab02/index.html">Lab 02: HTML Basics</a></h3>
+    <p>My first real webpage. I learned how HTML uses semantic elements to give meaning to content and built ordered and unordered lists for the first time.</p>
+    <ul>
+      <li>Semantic HTML structure with article and footer</li>
+      <li>Ordered and unordered lists</li>
+      <li>External links with target="_blank"</li>
+    </ul>
+
+    <h3><a href="lab03/index.html">Lab 03: Applying CSS</a></h3>
+    <p>I linked my first external stylesheet and learned that CSS is what makes HTML look good. I enjoyed it because it felt like drawing and coloring.</p>
+    <ul>
+      <li>Linked external CSS with a link tag</li>
+      <li>Changed colors, font sizes, and line spacing</li>
+    </ul>
+
+    <h3><a href="lab04/index.html">Lab 04: Web Image Formats</a></h3>
+    <p>A multi-page site showing three web image formats. I picked images that meant something to me personally.</p>
+    <ul>
+      <li>JPG: a mountain at sunset from Unsplash</li>
+      <li>GIF: Lamar Jackson running out the Ravens tunnel</li>
+      <li>WebP: the Mucho Gusto logo from where I work</li>
+    </ul>
+    <img src="images/mountain.jpg" alt="A snow-capped mountain at sunset">
+
+    <h3><a href="lab05/index.html">Lab 05: Responsive Design</a></h3>
+    <p>This lab taught me that websites need to work on phones too. I added a viewport meta tag and flexbox layouts.</p>
+    <ul>
+      <li>Viewport meta tag for mobile scaling</li>
+      <li>Flexbox to switch between single and multi-column layouts</li>
+    </ul>
+
+    <h3><a href="lab06/index.html">Lab 06: Website Evaluation</a></h3>
+    <p>I evaluated the official Baltimore Orioles website using CRAP design principles and ran an accessibility audit.</p>
+    <ul>
+      <li>Contrast, Repetition, and Proximity found on the site</li>
+      <li>Accessibility score: 35% with 174 critical issues</li>
+      <li>Recommendation: fix accessibility problems for all fans</li>
+    </ul>
+    <img src="images/orioles.png" alt="Screenshot of the Baltimore Orioles homepage">
+
+    <h3><a href="lab07/tierlist.html">Lab 07: MCU Tier List: Survey Form</a></h3>
+    <p>I built an HTML table ranking MCU heroes and a full survey form. Tables were scary at first but I ended up enjoying them.</p>
+    
+    <table>
+      <caption>MCU Hero Tier List</caption>
+      <thead>
+        <tr>
+          <th scope="col">Tier</th>
+          <th scope="col">Hero 1</th>
+          <th scope="col">Hero 2</th>
+          <th scope="col">Hero 3</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="tier-s">
+          <th scope="row">S</th>
+          <td><img src="images/spiderman.jpg" alt="Miles Morales Spider-Man"><br>Spider-Man</td>
+          <td><img src="images/ironman.jpg" alt="Iron Man flying"><br>Iron Man</td>
+          <td class="empty-cell">:</td>
+        </tr>
+        <tr class="tier-a">
+          <th scope="row">A</th>
+          <td>Captain America</td>
+          <td>Thor</td>
+          <td>Doctor Strange</td>
+        </tr>
+        <tr class="tier-b">
+          <th scope="row">B</th>
+          <td>Hulk</td>
+          <td>Black Panther</td>
+          <td>Shang-Chi</td>
+        </tr>
+        <tr class="tier-c">
+          <th scope="row">C</th>
+          <td>Ant-Man</td>
+          <td>Bucky Barnes</td>
+          <td class="empty-cell">:</td>
+        </tr>
+        <tr class="tier-d">
+          <th scope="row">D</th>
+          <td>War Machine</td>
+          <td>Falcon</td>
+          <td class="empty-cell">:</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3><a href="lab08/index.html">Lab 08: JavaScript Navigation</a></h3>
+    <p>I rebuilt the Lab 04 image site with a JavaScript-powered slide-out side navigation. Clicking the hamburger icon opens and closes the drawer.</p>
+    <ul>
+      <li>Used JavaScript to change CSS width on click</li>
+      <li>openNav() and closeNav() functions</li>
+      <li>CSS transition for smooth animation</li>
+    </ul>
+
+    <h3><a href="lab09/index.html">Lab 09: XML & JavaScript</a></h3>
+    <p>I used XMLHttpRequest to fetch an employee XML file and build a table dynamically. The button toggles the table on and off. The toggle feature was AI-assisted and fully 
+      documented in my code comments.</p>
+    <ul>
+      <li>XMLHttpRequest and onreadystatechange</li>
+      <li>Dynamically building HTML from XML data</li>
+      <li>Boolean toggle state variable</li>
+    </ul>
+
+    <h3><a href="lab10/index.html">Lab 10: RDF 1.1 Turtle Research Site</a></h3>
+    <p>A four-page research site about the RDF 1.1 Turtle web standard created by the W3C.</p>
+    <ul>
+      <li>What Is It?: RDF triples, subjects, predicates, objects</li>
+      <li>Why It Matters: Semantic Web and knowledge graphs</li>
+      <li>How It Is Used: Prefixes, real-world tools</li>
+    </ul>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Luke Ginski: CSIT 121 Final Portfolio</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
